@@ -1,8 +1,8 @@
 # Ember Clash — Two-Player Fighting Game
 
-[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/ffyhere-dot/ember-clash/rank.svg)](https://make.fun/leaderboard/best-two-player-fighting-game-20261129-1200)
-[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/ffyhere-dot/ember-clash/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/ffyhere-dot/two-player-fighting-game/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/ffyhere-dot/two-player-fighting-game/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 A complete two-player fighting game on a lantern bridge at dusk. **KITE the Ember
 Fox** (fast, orange, pointy-eared) duels **TUSK the Stone Boar** (slow, broad,
